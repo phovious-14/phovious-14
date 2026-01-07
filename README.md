@@ -1,42 +1,27 @@
-# Krishn
-**OWNERSHIP DRIVEN** • **PROBLEM SOLVER**
+<div align="center">
+  <!-- REPLACE THE SRC BELOW WITH YOUR UPLOADED IMAGE URL -->
+  <img src="https://raw.githubusercontent.com/phovious-14/3d-portfolio/main/assets/github_readme_banner_premium.png" width="100%" alt="Krishn Banner" />
 
-I build end-to-end systems using **Next.js**, **Node**, **FastAPI**, **Docker**, **CI/CD**, and **LLM integration**. I take complete ownership of products — from architecting scalable backends to crafting polished frontends and implementing robust LLM-powered production infrastructure.
+  <h1>「 KRISHN 」</h1>
+  <p align="center">
+    <b>OWNERSHIP DRIVEN</b> • <b>PROBLEM SOLVER</b> • <b>SYSTEMS ARCHITECT</b>
+  </p>
 
----
-
-### 🚀 Currently Focused On
-**[BetOnChat](https://github.com/phovious-14/Foundry_BetOnChat)**  
-*Opinions are Cheap. Stake Your Calm.*
-- Architecting a trustless protocol on EVM for real-time staking.
-- Solving the trust bottleneck in decentralized prediction markets.
-- Resulted in a 100% verifiable betting mechanism.
-
----
-
-### 🛠️ Technical Arsenal
-
-| Category | stack.overflow |
-| :--- | :--- |
-| **The Core** | `Next.js` `TypeScript` `React` `Tailwind` |
-| **Logic Layer** | `Node.js` `FastAPI` `Python` `Go` |
-| **Web3 / DeFi** | `Solidity` `Foundry` `EVM Architecture` `Superfluid` |
-| **Infrastructure** | `Docker` `CI/CD Pipelines` `LLM-Integration` |
+  <p align="center">
+    <img src="https://img.shields.io/badge/Status-Building_BetOnChat-7B61FF?style=for-the-badge&logo=rocket&logoColor=white" />
+    <img src="https://img.shields.io/badge/Focus-Predictive_Systems-white?style=for-the-badge&logo=target&logoColor=black" />
+  </p>
+</div>
 
 ---
 
-### 📁 Featured Implementations
+### 💻 System Terminal
 
-- **Farad**: Real-time streaming payment engine. Optimized brand-to-influencer settlement time from 30 days to seconds.
-- **AR Crypto Viz**: Immersive spatial rendering layer for NFTs. Built with React Native and ARCore for real-time asset visualization.
+```bash
+$ whoami
+> Krishn: A full-stack engineer who treats products like experiments and code like art.
+> Expertise: Architecting trustless protocols and high-performance LLM infrastructure.
 
----
-
-### 💬 Let's Connect
-- [Schedule a Call](https://calendly.com/krishnpanchal14/want-to-hire-me-or-have-project-in-mind)
-- [Twitter / X](https://x.com/BetOnchat_)
-- [LinkedIn](https://www.linkedin.com/in/krishnpanchal/) <!-- Replace with your actual LinkedIn if different -->
-
----
-
-> *"Ownership is the difference between a project that works and a product that scales."*
+$ status --current
+> Currently obsessed with solving the trust bottleneck in prediction markets.
+> "Ownership is the difference between a project that works and a product that scales."
