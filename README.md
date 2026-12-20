@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=180&section=header&text=Krishn%20Panchal&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%C2%B7%20Mobile%20%C2%B7%20AI%20Pipelines&descAlignY=60&descSize=16" width="100%" />
 
-<a href="https://krishn-five.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Founding+engineer+%40+Yaar;WhatsApp+%E2%86%92+structured+RFQs+with+Gemini+%2B+OCR;React+Native+%C2%B7+FastAPI+%C2%B7+PostGIS+%C2%B7+Cloud+Run;Open+to+founding+%2F+full-stack+%2F+FDE+roles" alt="Typing SVG" /></a>
+<a href="https://krishn-five.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Founding+engineer+%40+Yaar+%E2%80%94+AI+B2B+sourcing;Text%2C+voice+%26+photos+%E2%86%92+supplier+quotes;React+Native+%C2%B7+FastAPI+%C2%B7+PostGIS+%C2%B7+Cloud+Run;Open+to+founding+%2F+full-stack+%2F+FDE+roles" alt="Typing SVG" /></a>
 
 <a href="https://krishn-five.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-krishn--five.vercel.app-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/krishn-panchal-665388201/"><img src="https://img.shields.io/badge/LinkedIn-Krishn%20Panchal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -19,7 +19,7 @@
 
 Full-stack engineer who ships the whole thing: the mobile app, the API, the AI pipeline behind it, and the cloud it runs on.
 
-I'm the founding engineer at **Yaar**, where I built a WhatsApp sourcing workflow that turns messy text and photos into structured requests and routes them to the right suppliers. Before that I spent close to a year as a full-stack contractor at **[Beezie](https://beezie.com)** (~1,000 commits), building backend APIs and the "Claw" game feature.
+I'm the founding engineer at **Yaar**, an AI-assisted B2B sourcing product. Buyers describe what they need in plain words, a voice note or photos, and Yaar turns it into a structured request, matches suppliers and brings back comparable quotes. I built both the WhatsApp workflow and the mobile app. Before that I spent close to a year as a full-stack contractor at **[Beezie](https://beezie.com)** (~1,000 commits), building backend APIs and the "Claw" game feature.
 
 ```yaml
 role:     founding engineer @ Yaar
@@ -35,8 +35,8 @@ looking:  founding / full-stack / mobile / backend / forward-deployed roles
 **Yaar: WhatsApp sourcing engine** · [repo](https://github.com/phovious-14/yaar-whatsapp-workflow)
 FastAPI service that reads WhatsApp text and media, uses Google ADK (Gemini), OpenCV and Tesseract OCR to pull out what's actually being asked, and turns it into a structured RFQ. Suppliers are matched with PostGIS `ST_DWithin` plus weighted scoring that keeps the reasons for each match. Runs serverless on Cloud Run with Pub/Sub, Cloud Tasks, Cloud Storage and Secret Manager, covered by 41 pytest files.
 
-**Yaar: hyperlocal marketplace app** · [repo](https://github.com/phovious-14/yaar-mobile)
-React Native (Expo) app where people post a need and it reaches neighbours and shops within 5 km. Supabase Auth with row-level security, PostGIS proximity matching, Expo push notifications and OTA updates, plus an AI step that turns free-form posts into marketplace actions.
+**Yaar: B2B sourcing app** · [repo](https://github.com/phovious-14/yaar-mobile)
+One React Native app with two sides. Buyers start a request in a chat-first screen with text, voice or photos, set a delivery area by PIN code or location, then compare quotes on price, stock, MOQ, dispatch time and delivery terms. Suppliers get matched leads, review the requirement and attachments, and quote back, with their own catalog, inbox and earnings tabs. Built on Expo SDK 54 (React Native 0.81, React 19) with Expo Router, TanStack Query, Reanimated bottom sheets, push notifications, and EAS builds with OTA updates.
 
 **Beezie** · [beezie.com](https://beezie.com)
 Backend APIs on Hono / Elysia with Drizzle ORM, the "Claw" game feature, and Mixpanel analytics, shipped as a contract full-stack engineer.
@@ -59,7 +59,7 @@ Backend APIs on Hono / Elysia with Drizzle ORM, the "Claw" game feature, and Mix
   <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,gcp,docker,githubactions,solidity,git&perline=8" />
 </p>
 
-**Mobile:** React Native · Expo · EAS · push & OTA<br/>
+**Mobile:** React Native · Expo · Expo Router · TanStack Query · Reanimated · EAS · push & OTA<br/>
 **Backend:** FastAPI · Node · Hono · Elysia · Drizzle · GraphQL<br/>
 **AI:** Google ADK / Gemini · OCR (Tesseract, OpenCV) · pgvector · LLM pipelines<br/>
 **Data & cloud:** PostgreSQL / PostGIS · Supabase · PlanetScale · MongoDB · GCP Cloud Run, Pub/Sub, Cloud Tasks
