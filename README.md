@@ -59,9 +59,9 @@ Backend APIs on Hono / Elysia with Drizzle ORM, the "Claw" game feature, and Mix
   <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,gcp,docker,githubactions,solidity,git&perline=8" />
 </p>
 
-**Mobile:** React Native · Expo · EAS · push & OTA
-**Backend:** FastAPI · Node · Hono · Elysia · Drizzle · GraphQL
-**AI:** Google ADK / Gemini · OCR (Tesseract, OpenCV) · pgvector · LLM pipelines
+**Mobile:** React Native · Expo · EAS · push & OTA<br/>
+**Backend:** FastAPI · Node · Hono · Elysia · Drizzle · GraphQL<br/>
+**AI:** Google ADK / Gemini · OCR (Tesseract, OpenCV) · pgvector · LLM pipelines<br/>
 **Data & cloud:** PostgreSQL / PostGIS · Supabase · PlanetScale · MongoDB · GCP Cloud Run, Pub/Sub, Cloud Tasks
 
 ### 📈 Activity
