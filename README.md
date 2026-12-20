@@ -32,13 +32,13 @@ looking:  founding / full-stack / mobile / backend / forward-deployed roles
 
 ### 🛠️ What I've built
 
-**Yaar: WhatsApp sourcing engine** · [repo](https://github.com/phovious-14/yaar-whatsapp-workflow)
+**Yaar: WhatsApp sourcing engine** · [repo](https://github.com/phovious-14/yaar-whatsapp-workflow)<br/>
 FastAPI service that reads WhatsApp text and media, uses Google ADK (Gemini), OpenCV and Tesseract OCR to pull out what's actually being asked, and turns it into a structured RFQ. Suppliers are matched with PostGIS `ST_DWithin` plus weighted scoring that keeps the reasons for each match. Runs serverless on Cloud Run with Pub/Sub, Cloud Tasks, Cloud Storage and Secret Manager, covered by 41 pytest files.
 
-**Yaar: B2B sourcing app** · [repo](https://github.com/phovious-14/yaar-mobile)
+**Yaar: B2B sourcing app** · [repo](https://github.com/phovious-14/yaar-mobile)<br/>
 One React Native app with two sides. Buyers start a request in a chat-first screen with text, voice or photos, set a delivery area by PIN code or location, then compare quotes on price, stock, MOQ, dispatch time and delivery terms. Suppliers get matched leads, review the requirement and attachments, and quote back, with their own catalog, inbox and earnings tabs. Built on Expo SDK 54 (React Native 0.81, React 19) with Expo Router, TanStack Query, Reanimated bottom sheets, push notifications, and EAS builds with OTA updates.
 
-**Beezie** · [beezie.com](https://beezie.com)
+**Beezie** · [beezie.com](https://beezie.com)<br/>
 Backend APIs on Hono / Elysia with Drizzle ORM, the "Claw" game feature, and Mixpanel analytics, shipped as a contract full-stack engineer.
 
 ### 🚀 Side projects
